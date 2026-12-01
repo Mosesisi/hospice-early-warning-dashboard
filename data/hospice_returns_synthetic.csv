@@ -1,0 +1,25 @@
+hospice_id,hospice_name,region,beds,monthly_income_gbp,monthly_costs_gbp,monthly_surplus_deficit_gbp,reserves_months,staff_vacancy_pct,occupancy_pct,risk_score,risk_flag
+HSP-01,Hospice A,Region A,24,377000,322406,54594,6.1,7,72,0,Green
+HSP-02,Hospice B,Region B,24,230000,207043,22957,4.2,9,90,0,Green
+HSP-03,Hospice C,Region C,24,454000,394314,59686,5.9,19,82,15,Green
+HSP-04,Hospice D,Region D,16,420000,440460,-20460,4.1,15,87,30,Green
+HSP-05,Hospice E,Region A,36,394000,421689,-27689,2.7,7,74,45,Amber
+HSP-06,Hospice F,Region B,16,319000,272035,46965,10.1,7,81,0,Green
+HSP-07,Hospice G,Region C,20,202000,178468,23532,6.9,20,85,15,Green
+HSP-08,Hospice H,Region D,16,463000,494739,-31739,8.2,3,94,25,Green
+HSP-09,Hospice I,Region A,36,486000,456960,29040,5.4,5,95,0,Green
+HSP-10,Hospice J,Region B,36,405000,350048,54952,1.7,8,93,40,Amber
+HSP-11,Hospice K,Region C,16,256000,237622,18378,1.6,2,74,40,Amber
+HSP-12,Hospice L,Region D,30,251000,268132,-17132,7.8,4,78,25,Green
+HSP-13,Hospice M,Region A,30,392000,346593,45407,3.8,13,88,25,Green
+HSP-14,Hospice N,Region B,24,262000,229651,32349,6.4,16,95,5,Green
+HSP-15,Hospice O,Region C,24,359000,312241,46759,2.1,12,81,25,Green
+HSP-16,Hospice P,Region D,24,282000,273189,8811,3.3,18,88,35,Amber
+HSP-17,Hospice Q,Region A,16,478000,506801,-28801,9.3,11,70,25,Green
+HSP-18,Hospice R,Region B,36,333000,322754,10246,11.0,13,79,5,Green
+HSP-19,Hospice S,Region C,30,477000,490920,-13920,4.6,9,77,25,Green
+HSP-20,Hospice T,Region D,16,405000,413169,-8169,3.5,18,96,60,Red
+HSP-21,Hospice U,Region A,20,214000,230608,-16608,9.7,17,81,30,Green
+HSP-22,Hospice V,Region B,16,509000,544629,-35629,5.9,13,88,30,Green
+HSP-23,Hospice W,Region C,12,312000,272530,39470,6.2,12,78,5,Green
+HSP-24,Hospice X,Region D,24,519000,558759,-39759,7.7,2,95,25,Green
